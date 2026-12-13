@@ -1,17 +1,1 @@
-Task 3 of my Data Analysis internship at @Syntecxhub is done! 🚀
-
-I built an HR Analytics Dashboard to understand employee attrition across 1,470 employees.
-
-What I did:
-✅ Cleaned the data and built KPIs (attrition rate 16.1%, retention rate 83.9%)
-✅ Compared attrition across departments, job roles, salary bands and tenure
-✅ Ran a correlation analysis to find the key factors
-✅ Built an HR dashboard in Power BI with recommendations
-
-Key insights: employees working overtime leave at 30.5% vs 10.4% without it, and Sales Representatives have the highest attrition at 39.8%.
-
-Tools: Python, pandas, matplotlib, Power BI
-
-GitHub: <paste your repo link>
-
-#DataAnalysis #HRAnalytics #EmployeeAttrition #PowerBI #Python #Syntecxhub #Internship
+to add in resume and stay active in linkedin u can use
