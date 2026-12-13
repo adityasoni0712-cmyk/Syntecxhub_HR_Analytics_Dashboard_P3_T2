@@ -1,0 +1,5 @@
+DistanceBand,Employees,Left,AttritionRate,RetentionRate
+1-5 km,632,87,13.8,86.2
+6-10 km,394,57,14.5,85.5
+11-20 km,240,48,20.0,80.0
+20+ km,204,45,22.1,77.9

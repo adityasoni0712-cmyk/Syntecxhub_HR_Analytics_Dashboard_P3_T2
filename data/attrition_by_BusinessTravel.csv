@@ -1,0 +1,4 @@
+BusinessTravel,Employees,Left,AttritionRate,RetentionRate
+Non-Travel,150,12,8.0,92.0
+Travel_Frequently,277,69,24.9,75.1
+Travel_Rarely,1043,156,15.0,85.0

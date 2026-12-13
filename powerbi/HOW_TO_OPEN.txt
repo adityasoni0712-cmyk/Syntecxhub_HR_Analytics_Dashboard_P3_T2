@@ -1,0 +1,6 @@
+HOW TO OPEN THE POWER BI DASHBOARD
+1. Install Power BI Desktop. Turn on: File > Options > Preview features > "Power BI Project (.pbip) save option", then restart.
+2. Double-click HR_Analytics_Dashboard.pbip
+3. Click Refresh on the Home tab if the visuals are blank (data is embedded, no file path needed).
+Pages: Attrition Overview | Attrition Drivers | Salary Analysis | Employee Details
+TIP: in Power BI Desktop (edit mode) hold Ctrl and click a tab at the top to switch pages. In Reading view or after publishing a normal click works.

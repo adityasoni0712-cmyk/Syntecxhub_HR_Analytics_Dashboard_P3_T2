@@ -1,0 +1,281 @@
+{
+  "employees": 1470,
+  "left": 237,
+  "stayed": 1233,
+  "attrition_rate": 16.1,
+  "retention_rate": 83.9,
+  "avg_income": 6503,
+  "avg_income_left": 4787,
+  "avg_income_stayed": 6833,
+  "avg_tenure": 7.0,
+  "avg_tenure_left": 5.1,
+  "avg_age": 36.9,
+  "overtime_pct": 28.3,
+  "corr_top": {
+    "OverTimeFlag": 0.246,
+    "TotalWorkingYears": -0.171,
+    "JobLevel": -0.169,
+    "YearsInCurrentRole": -0.161,
+    "MonthlyIncome": -0.16,
+    "Age": -0.159,
+    "YearsWithCurrManager": -0.156,
+    "StockOptionLevel": -0.137
+  },
+  "dept": {
+    "Human Resources": {
+      "Employees": 63,
+      "Left": 12,
+      "AttritionRate": 19.0
+    },
+    "Research & Development": {
+      "Employees": 961,
+      "Left": 133,
+      "AttritionRate": 13.8
+    },
+    "Sales": {
+      "Employees": 446,
+      "Left": 92,
+      "AttritionRate": 20.6
+    }
+  },
+  "roles": {
+    "Sales Representative": {
+      "Employees": 83,
+      "Left": 33,
+      "AttritionRate": 39.8
+    },
+    "Laboratory Technician": {
+      "Employees": 259,
+      "Left": 62,
+      "AttritionRate": 23.9
+    },
+    "Human Resources": {
+      "Employees": 52,
+      "Left": 12,
+      "AttritionRate": 23.1
+    },
+    "Sales Executive": {
+      "Employees": 326,
+      "Left": 57,
+      "AttritionRate": 17.5
+    },
+    "Research Scientist": {
+      "Employees": 292,
+      "Left": 47,
+      "AttritionRate": 16.1
+    },
+    "Healthcare Representative": {
+      "Employees": 131,
+      "Left": 9,
+      "AttritionRate": 6.9
+    },
+    "Manufacturing Director": {
+      "Employees": 145,
+      "Left": 10,
+      "AttritionRate": 6.9
+    },
+    "Manager": {
+      "Employees": 102,
+      "Left": 5,
+      "AttritionRate": 4.9
+    },
+    "Research Director": {
+      "Employees": 80,
+      "Left": 2,
+      "AttritionRate": 2.5
+    }
+  },
+  "overtime": {
+    "No": {
+      "Employees": 1054,
+      "Left": 110,
+      "AttritionRate": 10.4
+    },
+    "Yes": {
+      "Employees": 416,
+      "Left": 127,
+      "AttritionRate": 30.5
+    }
+  },
+  "income": {
+    "<3K": {
+      "Employees": 395,
+      "Left": 113,
+      "AttritionRate": 28.6
+    },
+    "3K-6K": {
+      "Employees": 519,
+      "Left": 66,
+      "AttritionRate": 12.7
+    },
+    "6K-9K": {
+      "Employees": 223,
+      "Left": 24,
+      "AttritionRate": 10.8
+    },
+    "9K-12K": {
+      "Employees": 138,
+      "Left": 23,
+      "AttritionRate": 16.7
+    },
+    "12K+": {
+      "Employees": 195,
+      "Left": 11,
+      "AttritionRate": 5.6
+    }
+  },
+  "tenure": {
+    "0-2 yrs": {
+      "Employees": 342,
+      "Left": 102,
+      "AttritionRate": 29.8
+    },
+    "3-5 yrs": {
+      "Employees": 434,
+      "Left": 60,
+      "AttritionRate": 13.8
+    },
+    "6-10 yrs": {
+      "Employees": 448,
+      "Left": 55,
+      "AttritionRate": 12.3
+    },
+    "11-20 yrs": {
+      "Employees": 180,
+      "Left": 12,
+      "AttritionRate": 6.7
+    },
+    "20+ yrs": {
+      "Employees": 66,
+      "Left": 8,
+      "AttritionRate": 12.1
+    }
+  },
+  "travel": {
+    "Non-Travel": {
+      "Employees": 150,
+      "Left": 12,
+      "AttritionRate": 8.0
+    },
+    "Travel_Frequently": {
+      "Employees": 277,
+      "Left": 69,
+      "AttritionRate": 24.9
+    },
+    "Travel_Rarely": {
+      "Employees": 1043,
+      "Left": 156,
+      "AttritionRate": 15.0
+    }
+  },
+  "marital": {
+    "Divorced": {
+      "Employees": 327,
+      "Left": 33,
+      "AttritionRate": 10.1
+    },
+    "Married": {
+      "Employees": 673,
+      "Left": 84,
+      "AttritionRate": 12.5
+    },
+    "Single": {
+      "Employees": 470,
+      "Left": 120,
+      "AttritionRate": 25.5
+    }
+  },
+  "stock": {
+    "0": {
+      "Employees": 631,
+      "Left": 154,
+      "AttritionRate": 24.4
+    },
+    "1": {
+      "Employees": 596,
+      "Left": 56,
+      "AttritionRate": 9.4
+    },
+    "2": {
+      "Employees": 158,
+      "Left": 12,
+      "AttritionRate": 7.6
+    },
+    "3": {
+      "Employees": 85,
+      "Left": 15,
+      "AttritionRate": 17.6
+    }
+  },
+  "jobsat": {
+    "Low": {
+      "Employees": 289,
+      "Left": 66,
+      "AttritionRate": 22.8
+    },
+    "Medium": {
+      "Employees": 280,
+      "Left": 46,
+      "AttritionRate": 16.4
+    },
+    "High": {
+      "Employees": 442,
+      "Left": 73,
+      "AttritionRate": 16.5
+    },
+    "Very High": {
+      "Employees": 459,
+      "Left": 52,
+      "AttritionRate": 11.3
+    }
+  },
+  "wlb": {
+    "Bad": {
+      "Employees": 80,
+      "Left": 25,
+      "AttritionRate": 31.2
+    },
+    "Good": {
+      "Employees": 344,
+      "Left": 58,
+      "AttritionRate": 16.9
+    },
+    "Better": {
+      "Employees": 893,
+      "Left": 127,
+      "AttritionRate": 14.2
+    },
+    "Best": {
+      "Employees": 153,
+      "Left": 27,
+      "AttritionRate": 17.6
+    }
+  },
+  "age": {
+    "18-25": {
+      "Employees": 123,
+      "Left": 44,
+      "AttritionRate": 35.8
+    },
+    "26-35": {
+      "Employees": 606,
+      "Left": 116,
+      "AttritionRate": 19.1
+    },
+    "36-45": {
+      "Employees": 468,
+      "Left": 43,
+      "AttritionRate": 9.2
+    },
+    "46-55": {
+      "Employees": 226,
+      "Left": 26,
+      "AttritionRate": 11.5
+    },
+    "56+": {
+      "Employees": 47,
+      "Left": 8,
+      "AttritionRate": 17.0
+    }
+  }
+}
